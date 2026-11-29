@@ -127,7 +127,7 @@ def bd2_try(acc, code):
     if re.search(r"success|complete|\"ok\"|redeemed", t): return "success", text
     return "unknown", f"HTTP {r.status_code}: {text}"
 
-def auto_redeem(state, fresh_codes, accounts):
+def auto_redeem(state, fresh_codes, accounts, manual=()):
     pending, done = state.setdefault("pending", {}), state.setdefault("done", {})
     notified = state.setdefault("auth_notified", {})
     today = datetime.date.today().isoformat()
@@ -139,9 +139,11 @@ def auto_redeem(state, fresh_codes, accounts):
         for code in todo:
             kind, text = (hoyo_try if acc["kind"] == "hoyo" else bd2_try)(acc, code)
             print(f"[{acc['label']}] {code}: {kind} {text}")
-            if kind == "retry": break
+            if kind == "retry":
+                if (g, code) in manual: push("Manual redeem result", f"{code} on {acc['label']}: could not reach server, will retry\n{text}")
+                break
             if kind == "auth":
-                if notified.get(acc["id"]) != today:
+                if notified.get(acc["id"]) != today or (g, code) in manual:
                     push("Cookie expired", f"{acc['label']}: paste fresh cookies into the HOYO_ACCOUNTS secret.\n{text}", prio="high")
                     notified[acc["id"]] = today
                 break
@@ -149,6 +151,7 @@ def auto_redeem(state, fresh_codes, accounts):
             done[acc["id"]] = done[acc["id"]][-300:]
             if kind == "success": push("Redeemed", f"{code} on {acc['label']}", prio="high")
             elif kind == "unknown": push("Redeem result unclear", f"{acc['label']} {code}\n{text}")
+            elif (g, code) in manual: push("Manual redeem result", f"{code} on {acc['label']}: {kind}\n{text}")
             time.sleep(6 if acc["kind"] == "hoyo" else 1)
     for g in list(pending):                    # drop codes every account of that game has handled
         accs = [a for a in accounts if a["game"] == g]
@@ -213,8 +216,16 @@ def main(test):
     for item in os.environ.get("EXTRA_CODES", "").split():   # manual run: GAME:CODE GAME:CODE
         g, _, c = item.partition(":")
         if g.upper() in ("HSR", "ZZZ", "BD2") and c: fresh_codes.setdefault(g.upper(), set()).add(c.strip())
+    manual = set()
+    for item in os.environ.get("EXTRA_CODES", "").split():
+        g, _, c = item.partition(":")
+        if g.upper() in ("HSR", "ZZZ", "BD2") and c: manual.add((g.upper(), c.strip()))
     accounts = load_accounts()
-    if accounts: auto_redeem(state, fresh_codes, accounts)
+    if manual and not accounts:
+        push("Manual redeem: no accounts", "No accounts found. Check the HOYO_ACCOUNTS and BD2_NICKNAME secrets and that the workflow file passes them in.")
+    for g, c in sorted(manual):
+        if accounts and not any(a["game"] == g for a in accounts): push("Manual redeem: skipped", f"No {g} account is configured, so {c} was not tried.")
+    if accounts: auto_redeem(state, fresh_codes, accounts, manual)
     if new_sources: push("Alerter is running", f"Now watching {len(new_sources)} new sources. Existing codes were recorded silently.")
     state["based"] = sorted(based)
     state["heartbeat"] = datetime.date.today().isoformat()   # one commit a day keeps GitHub from pausing the schedule
