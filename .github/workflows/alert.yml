@@ -1,20 +1,29 @@
 name: code-alerter
 on:
-  schedule: [{cron: "*/15 * * * *"}]
+  schedule: [{cron: "*/15 * * * *"}]   # GitHub may delay runs by several minutes
   workflow_dispatch:
+    inputs:
+      codes:
+        description: "Optional, redeem now. Example: HSR:STARRAILGIFT BD2:SOMECODE"
+        required: false
+        default: ""
 permissions: {contents: write}
 concurrency: {group: alerter, cancel-in-progress: false}
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests beautifulsoup4
       - run: python alert.py
-        env: {NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}"}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          HOYO_ACCOUNTS: ${{ secrets.HOYO_ACCOUNTS }}
+          BD2_NICKNAME: ${{ secrets.BD2_NICKNAME }}
+          EXTRA_CODES: ${{ github.event.inputs.codes }}
       - run: |
           git config user.name "alerter"; git config user.email "alerter@users.noreply.github.com"
           git add seen.json
