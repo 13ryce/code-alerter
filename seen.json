@@ -24,6 +24,9 @@
   "HSR:600303075": [
    "TESTCODE12345",
    "STARRAILGIFT"
+  ],
+  "ZZZ:69333407": [
+   "ZENLESSGIFT"
   ]
  },
  "fails": {
@@ -39,15 +42,15 @@
   "https://www.pockettactics.com/nikke/codes": 0,
   "https://www.pockettactics.com/wuthering-waves/codes": 0,
   "https://www.pockettactics.com/zenless-zone-zero/codes": 0,
-  "https://www.prydwen.gg/nikke/codes": 6,
+  "https://www.prydwen.gg/nikke/codes": 7,
   "https://www.prydwen.gg/star-rail/codes": 0,
   "https://www.prydwen.gg/wuthering-waves/codes": 0,
   "https://www.prydwen.gg/zenless/codes": 0,
-  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 6,
-  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 6,
-  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 6,
-  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 6,
-  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 6,
+  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 7,
+  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 7,
+  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 7,
+  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 7,
+  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 7,
   "https://zenless-zone-zero.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json&redirects=1": 0
  },
  "heartbeat": "2026-11-29",
