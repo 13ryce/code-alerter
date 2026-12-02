@@ -28,7 +28,9 @@
    "AeonAha"
   ],
   "ZZZ:69333407": [
-   "ZENLESSGIFT"
+   "ZENLESSGIFT",
+   "3BRINGER1202",
+   "AGENTVRELEASE34"
   ]
  },
  "fails": {
@@ -44,18 +46,18 @@
   "https://www.pockettactics.com/nikke/codes": 0,
   "https://www.pockettactics.com/wuthering-waves/codes": 0,
   "https://www.pockettactics.com/zenless-zone-zero/codes": 0,
-  "https://www.prydwen.gg/nikke/codes": 11,
+  "https://www.prydwen.gg/nikke/codes": 12,
   "https://www.prydwen.gg/star-rail/codes": 0,
   "https://www.prydwen.gg/wuthering-waves/codes": 0,
   "https://www.prydwen.gg/zenless/codes": 0,
-  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 11,
-  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 11,
-  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 11,
-  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 11,
-  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 11,
+  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 12,
+  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 12,
+  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 12,
+  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 12,
+  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 12,
   "https://zenless-zone-zero.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json&redirects=1": 0
  },
- "heartbeat": "2026-12-01",
+ "heartbeat": "2026-12-02",
  "pending": {
   "BD2": [],
   "HSR": [],
@@ -621,8 +623,10 @@
    "WUWA4PC"
   ],
   "ZZZ": [
+   "3BRINGER1202",
    "4BPDRBT459RH",
    "ABZVGEWK3O",
+   "AGENTVRELEASE34",
    "ALICEYUZUHA",
    "ASTRANOMICAL",
    "BANDP43VWC7H",
