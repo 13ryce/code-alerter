@@ -1,7 +1,7 @@
 {
  "auth_notified": {
-  "HSR:600303075": "2026-12-13",
-  "ZZZ:69333407": "2026-12-13"
+  "HSR:600303075": "2026-12-14",
+  "ZZZ:69333407": "2026-12-14"
  },
  "based": [
   "https://allthings.how/brown-dust-2-codes/",
@@ -47,18 +47,18 @@
   "https://www.pockettactics.com/nikke/codes": 0,
   "https://www.pockettactics.com/wuthering-waves/codes": 0,
   "https://www.pockettactics.com/zenless-zone-zero/codes": 0,
-  "https://www.prydwen.gg/nikke/codes": 35,
+  "https://www.prydwen.gg/nikke/codes": 36,
   "https://www.prydwen.gg/star-rail/codes": 0,
   "https://www.prydwen.gg/wuthering-waves/codes": 0,
   "https://www.prydwen.gg/zenless/codes": 0,
-  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 35,
-  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 35,
-  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 35,
-  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 35,
-  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 35,
+  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 36,
+  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 36,
+  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 36,
+  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 36,
+  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 36,
   "https://zenless-zone-zero.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json&redirects=1": 0
  },
- "heartbeat": "2026-12-13",
+ "heartbeat": "2026-12-14",
  "pending": {
   "BD2": [],
   "HSR": [
@@ -67,10 +67,12 @@
    "7B4VU9SSYEVT",
    "7SLDDQTSZESF",
    "HT4DV8SBYFTB",
-   "REDVELVETFR1"
+   "REDVELVETFR1",
+   "INTERVIEW"
   ],
   "ZZZ": [
-   "RETURN2ZZZ"
+   "RETURN2ZZZ",
+   "INTERVIEW"
   ]
  },
  "seen": {
@@ -318,6 +320,7 @@
    "HYACINEHEALS",
    "IC66H7K4D1F3",
    "IFYOUAREREADINGTHIS",
+   "INTERVIEW",
    "JB3F5KH6BFG7",
    "JB9BE7K5RQY3",
    "JS2QEA3SDHFK",
@@ -601,6 +604,7 @@
    "HITTHEROAD",
    "ILLUSIONHAUNTS",
    "IMPERATOR",
+   "INTERVIEW",
    "INTOTHEFOG",
    "JOURNEYWELL",
    "KEEPONSHINING",
@@ -661,6 +665,7 @@
    "HSAHLWFEFE",
    "INKSHIFT33",
    "INKSHIFT34",
+   "INTERVIEW",
    "JRNY2SKY",
    "KANURBT5MQ8D",
    "KRAMPUS",
