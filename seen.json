@@ -1,7 +1,7 @@
 {
  "auth_notified": {
-  "HSR:600303075": "2026-12-24",
-  "ZZZ:69333407": "2026-12-24"
+  "HSR:600303075": "2026-12-25",
+  "ZZZ:69333407": "2026-12-25"
  },
  "based": [
   "https://allthings.how/brown-dust-2-codes/",
@@ -52,14 +52,14 @@
   "https://www.prydwen.gg/star-rail/codes": 0,
   "https://www.prydwen.gg/wuthering-waves/codes": 0,
   "https://www.prydwen.gg/zenless/codes": 0,
-  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 76,
-  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 76,
-  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 76,
-  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 76,
-  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 76,
+  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 77,
+  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 77,
+  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 77,
+  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 77,
+  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 77,
   "https://zenless-zone-zero.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json&redirects=1": 0
  },
- "heartbeat": "2026-12-24",
+ "heartbeat": "2026-12-25",
  "pending": {
   "BD2": [],
   "HSR": [
