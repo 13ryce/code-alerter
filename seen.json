@@ -52,11 +52,11 @@
   "https://www.prydwen.gg/star-rail/codes": 0,
   "https://www.prydwen.gg/wuthering-waves/codes": 0,
   "https://www.prydwen.gg/zenless/codes": 0,
-  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 98,
-  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 98,
-  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 98,
-  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 98,
-  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 98,
+  "https://www.reddit.com/r/BrownDust2/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 99,
+  "https://www.reddit.com/r/HonkaiStarRail/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 99,
+  "https://www.reddit.com/r/NikkeMobile/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 99,
+  "https://www.reddit.com/r/WutheringWaves/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 99,
+  "https://www.reddit.com/r/ZZZ_Official/search.rss?q=code+OR+redeem&restrict_sr=1&sort=new&t=week": 99,
   "https://zenless-zone-zero.fandom.com/api.php?action=parse&page=Redemption_Code&prop=text&format=json&redirects=1": 0
  },
  "heartbeat": "2026-12-30",
@@ -77,7 +77,8 @@
    "RETURN2ZZZ",
    "INTERVIEW",
    "RIVALS",
-   "SEASUNBRINGER"
+   "SEASUNBRINGER",
+   "WITHCECILIA"
   ]
  },
  "seen": {
@@ -714,6 +715,7 @@
    "VOIDHUNTER",
    "VOIDHUNTER1230",
    "VRELEASE25",
+   "WITHCECILIA",
    "XTNDQAS44985",
    "YANAGIGIFTALL",
    "YUZUHAGIFT",
